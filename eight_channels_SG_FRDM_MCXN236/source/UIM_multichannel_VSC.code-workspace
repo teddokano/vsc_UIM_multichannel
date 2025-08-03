@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"name": "_r01lib_frdm_mcxn947",
+			"path": "../../_r01lib_frdm_mcxn947"
+		},
+		{
+			"name": "AFE_UIM_NAFE13388_8_channel_input_FRDM_MCXN947",
+			"path": "../../AFE_UIM_NAFE13388_8_channel_input_FRDM_MCXN947"
+		},
+		{
+			"name": "_r01lib_frdm_mcxn236",
+			"path": "../../_r01lib_frdm_mcxn236"
+		},
+		{
+			"name": "eight_channels_SG_FRDM_MCXN236",
+			"path": ".."
+		}
+	]
+}
